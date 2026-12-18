@@ -1,10 +1,14 @@
-\<h1 align="center">SAMIRA MAJIDI\</h1>
+<h1 align="center">SAMIRA MAJIDI</h1>
 
-\<h3 align="center">Full-Stack Developer\</h3>
+<h3 align="center">Full-Stack Developer</h3>
 
-\<p align="center">   TypeScript \&nbsp;·\&nbsp; React \&nbsp;·\&nbsp; Next.js \&nbsp;·\&nbsp; Node.js \&nbsp;·\&nbsp; NestJS \</p>
+<p align="center">
+  TypeScript &nbsp;·&nbsp; React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; NestJS
+</p>
 
-\<p align="center">   \<i>Designing and developing web applications, from database to interface.\</i> \</p>
+<p align="center">
+  <i>Designing and developing web applications, from database to interface.</i>
+</p>
 
 ---
 
